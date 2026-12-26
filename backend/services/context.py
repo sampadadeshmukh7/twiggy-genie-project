@@ -45,22 +45,30 @@ def _condition(code):
 
 async def get_meal_and_weather_context(city: str) -> dict:
     slot = meal_slot()
-    coords = CITIES.get(city)
+    normalized_city = (city or "").strip().title()
+    coords = CITIES.get(normalized_city)
     if not coords:
+        print(f"[context] Unknown city for weather: {city!r}", flush=True)
         return {"meal_slot": slot, "weather_summary": "weather unavailable"}
-    cached = _CACHE.get(city)
+    cached = _CACHE.get(normalized_city)
     if cached and time.monotonic() - cached[0] < _TTL:
         return {"meal_slot": slot, "weather_summary": cached[1]}
     try:
-        async with httpx.AsyncClient(timeout=2.0) as client:
-            response = await client.get("https://api.open-meteo.com/v1/forecast", params={
-                "latitude": coords[0], "longitude": coords[1],
-                "current": "temperature_2m,weather_code", "timezone": "Asia/Kolkata",
-            })
+        async with httpx.AsyncClient(timeout=6.0) as client:
+            response = await client.get(
+                "https://api.open-meteo.com/v1/forecast",
+                params={
+                    "latitude": coords[0],
+                    "longitude": coords[1],
+                    "current": "temperature_2m,weather_code",
+                    "timezone": "Asia/Kolkata",
+                },
+            )
             response.raise_for_status()
             current = response.json()["current"]
             summary = f"{_condition(int(current['weather_code']))}, {round(current['temperature_2m'])}°C"
-            _CACHE[city] = (time.monotonic(), summary)
-    except (httpx.HTTPError, KeyError, TypeError, ValueError):
+            _CACHE[normalized_city] = (time.monotonic(), summary)
+    except (httpx.HTTPError, KeyError, TypeError, ValueError) as exc:
+        print(f"[context] Weather fetch failed for {normalized_city}: {exc!r}", flush=True)
         summary = "weather unavailable"
     return {"meal_slot": slot, "weather_summary": summary}
