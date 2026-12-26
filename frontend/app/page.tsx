@@ -142,7 +142,7 @@ export default function Home() {
   const [cart, setCart] = useState<Cart>(empty);
   const [confirmation, setConfirmation] = useState<Confirmation | null>(null);
   const [second, setSecond] = useState(false);
- const [orderId, setOrderId] = useState("");
+  const [orderId, setOrderId] = useState("");
   const [placedOrder, setPlacedOrder] = useState<Confirmation | null>(null);
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
@@ -204,7 +204,7 @@ export default function Home() {
       } else {
         setAuthUserId(session.user.id);
         if (event === "TOKEN_REFRESHED") {
-        loadProfile().catch(() => {});
+          loadProfile().catch(() => {});
         }
       }
     });
@@ -527,6 +527,15 @@ export default function Home() {
     });
   };
 
+  const openGenie = () => {
+    if (!profile) {
+      setError("Please sign up or login to your account");
+      document.getElementById("discovery")?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    setPanel("chat");
+  };
+
   return (
     <div className="shell">
       <div className="woodland">
@@ -539,7 +548,7 @@ export default function Home() {
         </div>
         <nav>
           {!profile && <button onClick={() => setPanel("login")}>Profile</button>}
-          <button className="genie-link" onClick={() => setPanel("chat")}>✦ Ask Genie</button>
+          <button className="genie-link" onClick={openGenie}>✦ Ask Genie</button>
           {profile ? (
             <>
               <button onClick={() => setPanel("profile")}>{profile.name || "Profile"}</button>
@@ -577,7 +586,8 @@ export default function Home() {
             ["MY DIET & BUDGET", "VEG · JAIN · ALLERGEN SAFE"]
           ].map(([title, subtitle], i) => <button className="feature" key={title} onClick={() => {
             if (i === 0) { run(discover); document.getElementById("discovery")?.scrollIntoView({behavior: "smooth"}); }
-            else setPanel(i === 1 ? "chat" : profile ? "profile" : "login");
+            else if (i === 1) { openGenie(); }
+            else setPanel(profile ? "profile" : "login");
           }}><strong>{title}</strong><small>{subtitle}</small><span className="arrow">→</span><div className="feature-art"><FoodArt variant={i + 2}/></div></button>)}
         </div>
       </section>

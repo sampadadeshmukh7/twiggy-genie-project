@@ -19,18 +19,50 @@ Prompt instructions alone can be bypassed by hallucinations or prompt injections
 - **MCP Server (`/mcp`):** Remote Streamable HTTP server with per-user Bearer auth and 11 typed tools.
 - **Genie Web App (`frontend/`):** TypeScript frontend with streaming chat, visible tool-call traces, live cart, voice input/output, Hinglish support, time/weather suggestions, and shared group-order baskets (`/group/[code]`).
 
-## Feature Status
+## Core Features : 
 
-| Area | Status | Notes |
-|---|---|---|
-| **M1** Auth & Profile | Done | Sign up/login, per-user cart/order isolation, diet/allergens/city/budget profile. |
-| **M2** Commerce API | Done | Filters (cuisine, veg/Jain, price, rating, ETA), closed-restaurant blocking, status simulator. |
-| **M3** MCP Server (`/mcp`) | Done | 11 typed tools verified in MCP Inspector; `place_order` rejects invalid `confirmation_id`. |
-| **M4** Genie Agent | Done | Multi-turn edits, one clarifying question when ambiguous, preview before ordering. |
-| **M5** Guardrails | Done | Code-level diet, allergen, closed-restaurant, >₹2,000, and confirmation-ID checks. |
-| **M6** Evals | Done | 25 live end-to-end intents via `backend/evals/run_evals.py`. |
-| **G1–G3** Streaming, Memory, Tracking | Done | Readable tool trace, profile preference persistence, live order tracking. |
-| **Bonus** | Done | Voice I/O, Hinglish, shared group orders (`/group/[code]`), time/weather suggestions. |
+### ✦ Genie AI Conversational Agent & Voice I/O
+A multi-turn food concierge supporting natural language and **Hinglish** requests. Genie handles multi-turn cart edits, asks a single clarifying question when a request is ambiguous, and generates an itemized order preview before placing anything. Includes **voice input (microphone)** and **audio playback** controls for hands-free ordering.
+
+### 💬 Recent Chats & Multi-Session Workspace
+Manage multiple conversations from the Genie sidebar with a **+ New chat** button and a persistent **Recent chats** list. Switch cleanly between past sessions, with automatic workspace reset on logout.
+
+### 🧾 Order History & One-Click Reorder
+A dedicated **Orders** tab inside the Genie workspace displays your past orders with status, items, and totals. Jump straight into live tracking for any order or **reorder** previous items back into your cart with a single click.
+
+### 🔌 MCP Server (`/mcp`)
+Exposes **11 typed Model Context Protocol (MCP) tools** (verified in MCP Inspector) powering restaurant discovery, menu lookup, cart management, and checkout. Tool execution enforces strict server-side validation—for example, `place_order` rejects any invalid or unverified `confirmation_id`.
+
+### 🛡️ Code-Level Guardrails & Checkout Safeguards
+Enforces deterministic, code-level safety checks across both the API and agent tools:
+- **Diet & Allergens:** Enforces saved dietary preferences (`veg`, `jain`, `eggetarian`, `nonveg`) and allergen restrictions.
+- **Closed-Restaurant Blocking:** Prevents ordering from kitchens that are currently closed.
+- **Budget & High-Value Safeguards:** Flags orders that exceed your saved meal budget (showing the exact over-budget amount) and requires an explicit second confirmation for orders over **₹2,000**.
+- **Confirmation-ID Verification:** Requires a valid, server-issued `confirmation_id` before finalizing any order.
+
+### ⚡ Real-Time Streaming, Tool Traces & Persistent Memory
+Streams Genie's responses token-by-token over Server-Sent Events (SSE) with automatic fallback, shows a readable, expandable **Tool activity** trace of every backend tool called in real time, and persists your profile preferences (city, address, diet, allergens, and budget) across sessions.
+
+### 🔎 Multi-City Restaurant Discovery & Menus
+Browse and filter kitchens across **Bengaluru, Chennai, Delhi, Hyderabad, Mumbai, and Pune** by cuisine, veg/Jain diet, maximum price, minimum rating, delivery ETA, and keyword search. Open any restaurant to view its full menu with Jain-friendly badges, spice levels, prep times, allergen lists, and live open/closed status.
+
+### 🛒 Interactive Cart & Bill Breakdown
+Slide-out cart drawer with quantity steppers, single-item removal, clear-cart controls, and an itemized bill summary showing subtotal, delivery fee, 5% tax, final total, and estimated delivery time.
+
+### 👥 Live Group Ordering (`/group/[code]`)
+Start a shared group order directly from your cart and invite friends with a shareable link. View a live participant-by-participant basket with automatic polling, remove items as the host, and sync everyone's selections into your main cart in one click (with clear notices for any skipped items).
+
+### 📦 Live Order Tracking & Status Simulator
+Displays an order confirmation card and a visual step-by-step timeline (`PLACED` → `ACCEPTED` → `PREPARING` → `OUT_FOR_DELIVERY` → `DELIVERED`) powered by a built-in **order status simulator**. Live updates stream via SSE into both the tracker and Genie chat, with early-stage order cancellation (`PLACED` / `ACCEPTED`).
+
+### 🌦️ Live Weather & Meal-Time Context
+Fetches current local weather (via Open-Meteo, cached per city) and detects the current IST meal slot (breakfast, lunch, evening snacks, dinner, or late-night) so Genie tailors suggestions to the moment—like warm comfort food on cool or rainy evenings and lighter options in hot weather.
+
+### 🔐 Supabase Auth, Profile Sync & Per-User Isolation
+Email/password sign-up and login powered by Supabase Auth with FastAPI Bearer-token verification, automatic Postgres user provisioning, an editable profile drawer synced with Supabase, friendly sign-in prompts for logged-out visitors, and strict **per-user cart and order isolation**.
+
+### 🧪 Automated End-to-End Agent Evaluations
+Includes an automated evaluation suite (`backend/evals/run_evals.py`) running **25 live end-to-end user intents** to verify multi-turn ordering accuracy, tool reliability, and guardrail enforcement.
 
 ## Local Setup
 
