@@ -2,7 +2,7 @@
 
 AI-native food ordering across 6 Indian cities with a FastAPI commerce backend, a per-user authenticated Streamable HTTP MCP server (`/mcp`), and Genie—a streaming web agent backed by the same tools.
 
-- **Live Demo:** `https://<your-live-url>`
+- **Live Demo:** https://twiggy-genie-project-ten.vercel.app/
 - **Architecture:** See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the diagram, data model, and trade-offs.
 
 ## Why Safety Lives in Code
