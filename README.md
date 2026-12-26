@@ -68,7 +68,31 @@ Includes an automated evaluation suite (`backend/evals/run_evals.py`) running **
 
 ### 1. Environment Variables (`.env.example`)
 
-Copy `.env.example` to `backend/.env` and `frontend/.env.local`:
+## Environment Variables
+
+Copy the example environment files and fill in your credentials before running locally or deploying.
+
+### Frontend (`frontend/.env.local`)
+
+```env
+NEXT_PUBLIC_API_URL=[http://127.0.0.1:8000](http://127.0.0.1:8000)
+NEXT_PUBLIC_SUPABASE_URL=[https://your-project.supabase.co](https://your-project.supabase.co)
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+
+
+# Database (Supabase Postgres)
+DATABASE_URL=postgresql+asyncpg://postgres:your-password@your-host:5432/postgres
+
+# Supabase Auth
+SUPABASE_URL=[https://your-project.supabase.co](https://your-project.supabase.co)
+SUPABASE_ANON_KEY=your-supabase-anon-key
+SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
+
+# LLM Provider (use the key for the provider configured in your backend)
+GEMINI_API_KEY=your-llm-api-key
+
+# CORS / Frontend Origin
+CORS_ORIGINS=http://localhost:3000
 
 
 ### 2. Run Backend
