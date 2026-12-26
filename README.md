@@ -5,6 +5,18 @@ AI-native food ordering across 6 Indian cities with a FastAPI commerce backend, 
 - **Live Demo:** https://twiggy-genie-project-ten.vercel.app/
 - **Architecture:** See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the diagram, data model, and trade-offs.
 
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| **Frontend** | Next.js, TypeScript, Tailwind CSS (deployed on **Vercel**) |
+| **Backend** | Python, FastAPI, Uvicorn, `asyncpg`, `httpx` (deployed on **Render**) |
+| **Auth & Database** | **Supabase** (Auth with Bearer-token verification + Postgres) |
+| **Agent & Tools** | Model Context Protocol (**MCP**) server at `/mcp` with 11 typed tools |
+| **Real-Time Streaming** | Server-Sent Events (**SSE**) for live chat responses and order tracking |
+| **Context API** | **Open-Meteo** for live city-level weather suggestions |
+| **Testing & Evals** | Automated end-to-end evaluation suite (`backend/evals/run_evals.py`) |
+
 ## Why Safety Lives in Code
 
 Prompt instructions alone can be bypassed by hallucinations or prompt injections in restaurant descriptions. Hard rules are enforced server-side:
@@ -162,8 +174,6 @@ python evals/run_evals.py --limit 25
 ## AI Usage Log
 
 This project was developed with AI-assisted coding and debugging tools while keeping architecture decisions, final edits, and live verification under human review.
-
-## AI Usage Log
 
 | Tool | Role |
 |---|---|
