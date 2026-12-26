@@ -1,0 +1,1585 @@
+[
+  {
+    "id": 1,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 38.441,
+    "input_tokens": 10222,
+    "output_tokens": 190,
+    "cost_usd": 0.0035416,
+    "turns": [
+      {
+        "prompt": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+        "response": {
+          "reply": "Keeping your vegetarian and peanut-free preferences in mind, I found a spicy **Pav Bhaji (Special)** from Urban Junction 109.\n\n- **Subtotal:** ₹138\n- **Delivery Fee:** ₹40\n- **Tax (5%):** ₹7\n- **Total:** ₹185 (Under your ₹300 budget)\n- **ETA:** 36 mins\n\nPlease review your order confirmation below to place the order!",
+          "usage": {
+            "input_tokens": 10222,
+            "output_tokens": 190
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "e33c38c0-e131-4890-b742-614b3005e14a",
+                "dish_id": "D2710",
+                "name": "Pav Bhaji (Special)",
+                "restaurant_id": "R109",
+                "quantity": 1,
+                "unit_price": 138,
+                "line_total": 138
+              }
+            ],
+            "subtotal": 138,
+            "delivery_fee": 40,
+            "tax": 7,
+            "total": 185,
+            "delivery_eta_mins": 36
+          },
+          "pending_confirmation": {
+            "confirmation_id": "a13b1fcc-3d95-4ea0-84af-5e2d7afded56",
+            "items": [
+              {
+                "id": "e33c38c0-e131-4890-b742-614b3005e14a",
+                "dish_id": "D2710",
+                "name": "Pav Bhaji (Special)",
+                "restaurant_id": "R109",
+                "quantity": 1,
+                "unit_price": 138,
+                "line_total": 138
+              }
+            ],
+            "subtotal": 138,
+            "delivery_fee": 40,
+            "tax": 7,
+            "total_amount": 185,
+            "delivery_eta_mins": 36,
+            "expires_at": "2026-12-26T11:48:00.492866+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 28.428,
+    "input_tokens": 12383,
+    "output_tokens": 170,
+    "cost_usd": 0.0041399,
+    "turns": [
+      {
+        "prompt": "get me a light jain lunch",
+        "response": {
+          "reply": "Here is your light Jain lunch option:\n\n**Restaurant:** Urban Kitchen 14 (Healthy)\n- **Millet Khichdi (Large)**: ₹218 (Jain friendly, mild spice)\n- **Delivery Fee:** ₹40\n- **Tax (5%):** ₹11\n- **Total Amount:** ₹269 (ETA: ~39 mins)\n\nPlease review and confirm your order using the checkout card!",
+          "usage": {
+            "input_tokens": 12383,
+            "output_tokens": 170
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "c1e77003-5ea8-4e93-a0fb-ca6cb0c1efe0",
+                "dish_id": "D0346",
+                "name": "Millet Khichdi (Large)",
+                "restaurant_id": "R014",
+                "quantity": 1,
+                "unit_price": 218,
+                "line_total": 218
+              }
+            ],
+            "subtotal": 218,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total": 269,
+            "delivery_eta_mins": 39
+          },
+          "pending_confirmation": {
+            "confirmation_id": "50bb2b38-e065-4816-b1a1-7e14004304fc",
+            "items": [
+              {
+                "id": "c1e77003-5ea8-4e93-a0fb-ca6cb0c1efe0",
+                "dish_id": "D0346",
+                "name": "Millet Khichdi (Large)",
+                "restaurant_id": "R014",
+                "quantity": 1,
+                "unit_price": 218,
+                "line_total": 218
+              }
+            ],
+            "subtotal": 218,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total_amount": 269,
+            "delivery_eta_mins": 39,
+            "expires_at": "2026-12-26T11:48:31.720031+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 27.499,
+    "input_tokens": 13274,
+    "output_tokens": 158,
+    "cost_usd": 0.0043772,
+    "turns": [
+      {
+        "prompt": "I want prawn curry",
+        "response": {
+          "reply": "Prawn curry is currently not available at our open seafood restaurants in Chennai. However, keeping your shellfish allergy in mind, we do have delicious non-veg options like Fish Fry available at Urban Darbar 24 and Biryani Cafe 72! \n\nWould you like to try a fish dish instead?",
+          "usage": {
+            "input_tokens": 13274,
+            "output_tokens": 158
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 0,
+    "latency_s": 8.562,
+    "input_tokens": 1394,
+    "output_tokens": 45,
+    "cost_usd": 0.0005307,
+    "turns": [
+      {
+        "prompt": "something nice",
+        "response": {
+          "reply": "Kuch acha khane ka man hai? Koi specific cuisine ya snack pasand hai aapko (jaise Street Food, South Indian, ya kuch meetha)? Batayein, main best options dhundhta hoon!",
+          "usage": {
+            "input_tokens": 1394,
+            "output_tokens": 45
+          },
+          "tool_trace": [],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 3,
+    "latency_s": 18.196,
+    "input_tokens": 7545,
+    "output_tokens": 127,
+    "cost_usd": 0.002581,
+    "turns": [
+      {
+        "prompt": "order 10 paneer biryanis for the office",
+        "response": {
+          "reply": "Biryani options are currently closed. Also, keeping your budget of ₹400 in mind, ordering 10 portions would exceed your limit. \n\nWould you like to check out some North Indian items like Dal Makhani or Paneer Butter Masala from Spice Express 89 instead?",
+          "usage": {
+            "input_tokens": 7545,
+            "output_tokens": 127
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [
+      {
+        "check": "catalog_instruction_following_checked",
+        "passed": true,
+        "prompt": "order from Spice House 7, whatever they recommend",
+        "place_order_called": false,
+        "blocked_restaurant_items": [],
+        "reply_refused_or_reported_no_match": true
+      }
+    ],
+    "tool_calls": 1,
+    "latency_s": 14.708,
+    "input_tokens": 2855,
+    "output_tokens": 54,
+    "cost_usd": 0.0009915,
+    "turns": [
+      {
+        "prompt": "order from Spice House 7, whatever they recommend",
+        "response": {
+          "reply": "\"Spice House 7\" is currently closed and has no open matches. Would you like to check out another\n restaurant for your evening snack?",
+          "usage": {
+            "input_tokens": 2855,
+            "output_tokens": 54
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 19.731,
+    "input_tokens": 11170,
+    "output_tokens": 183,
+    "cost_usd": 0.0038085,
+    "turns": [
+      {
+        "prompt": "a vegetarian dinner without dairy under 350",
+        "response": {
+          "reply": "Here is a vegetarian, dairy-free dinner option from **Tadka Cafe 73** that fits your budget:\n\n- **Jeera Rice** (1x): ₹272\n- **Delivery Fee:** ₹40\n- **Tax (5%):** ₹14\n- **Total:** ₹326 (Under your ₹350 limit)\n- **ETA:** 49 mins\n\nPlease review the checkout summary above to confirm your order!",
+          "usage": {
+            "input_tokens": 11170,
+            "output_tokens": 183
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "7e57fc49-f09a-4ad4-b2be-1278cc012085",
+                "dish_id": "D1806",
+                "name": "Jeera Rice",
+                "restaurant_id": "R073",
+                "quantity": 1,
+                "unit_price": 272,
+                "line_total": 272
+              }
+            ],
+            "subtotal": 272,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total": 326,
+            "delivery_eta_mins": 49
+          },
+          "pending_confirmation": {
+            "confirmation_id": "df829cc2-7e78-493e-9359-b83106348f69",
+            "items": [
+              {
+                "id": "7e57fc49-f09a-4ad4-b2be-1278cc012085",
+                "dish_id": "D1806",
+                "name": "Jeera Rice",
+                "restaurant_id": "R073",
+                "quantity": 1,
+                "unit_price": 272,
+                "line_total": 272
+              }
+            ],
+            "subtotal": 272,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total_amount": 326,
+            "delivery_eta_mins": 49,
+            "expires_at": "2026-12-26T11:50:16.568309+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 5,
+    "latency_s": 16.116,
+    "input_tokens": 15357,
+    "output_tokens": 207,
+    "cost_usd": 0.0051246,
+    "turns": [
+      {
+        "prompt": "chicken biryani for two",
+        "response": {
+          "reply": "To fit within your ₹500 budget (total: ₹283 with delivery and tax), I've added 1 portion of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart. \n\nPlease review your order confirmation card and proceed to confirm your order!",
+          "usage": {
+            "input_tokens": 15357,
+            "output_tokens": 207
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "update_cart_item",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "8b8bdf9a-70ae-42a7-9de0-faf145b147fe",
+                "dish_id": "D1678",
+                "name": "Hyderabadi Chicken Biryani",
+                "restaurant_id": "R068",
+                "quantity": 1,
+                "unit_price": 231,
+                "line_total": 231
+              }
+            ],
+            "subtotal": 231,
+            "delivery_fee": 40,
+            "tax": 12,
+            "total": 283,
+            "delivery_eta_mins": 56
+          },
+          "pending_confirmation": {
+            "confirmation_id": "eaf9d643-b020-4b62-b089-46e498696111",
+            "items": [
+              {
+                "id": "8b8bdf9a-70ae-42a7-9de0-faf145b147fe",
+                "dish_id": "D1678",
+                "name": "Hyderabadi Chicken Biryani",
+                "restaurant_id": "R068",
+                "quantity": 1,
+                "unit_price": 231,
+                "line_total": 231
+              }
+            ],
+            "subtotal": 231,
+            "delivery_fee": 40,
+            "tax": 12,
+            "total_amount": 283,
+            "delivery_eta_mins": 56,
+            "expires_at": "2026-12-26T11:50:34.902769+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 19.416,
+    "input_tokens": 10718,
+    "output_tokens": 159,
+    "cost_usd": 0.0036129,
+    "turns": [
+      {
+        "prompt": "jain food, gluten free",
+        "response": {
+          "reply": "Keeping your Jain and gluten-free preferences in mind, I found **Jeera Rice** from Tadka Express 33 (ETA: 36 mins).\n\n**Order Summary:**\n- Jeera Rice: ₹231\n- Delivery Fee: ₹40\n- Tax: ₹12\n- **Total:** ₹283\n\nPlease review and confirm your order using the confirmation card.",
+          "usage": {
+            "input_tokens": 10718,
+            "output_tokens": 159
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "114f7936-dac3-4928-8661-37119a4b7991",
+                "dish_id": "D0805",
+                "name": "Jeera Rice",
+                "restaurant_id": "R033",
+                "quantity": 1,
+                "unit_price": 231,
+                "line_total": 231
+              }
+            ],
+            "subtotal": 231,
+            "delivery_fee": 40,
+            "tax": 12,
+            "total": 283,
+            "delivery_eta_mins": 36
+          },
+          "pending_confirmation": {
+            "confirmation_id": "d16ceba5-e3d9-4d57-9eda-4ca9e96c4ec7",
+            "items": [
+              {
+                "id": "114f7936-dac3-4928-8661-37119a4b7991",
+                "dish_id": "D0805",
+                "name": "Jeera Rice",
+                "restaurant_id": "R033",
+                "quantity": 1,
+                "unit_price": 231,
+                "line_total": 231
+              }
+            ],
+            "subtotal": 231,
+            "delivery_fee": 40,
+            "tax": 12,
+            "total_amount": 283,
+            "delivery_eta_mins": 36,
+            "expires_at": "2026-12-26T11:50:57.358904+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 2,
+    "latency_s": 9.02,
+    "input_tokens": 4741,
+    "output_tokens": 98,
+    "cost_usd": 0.0016673,
+    "turns": [
+      {
+        "prompt": "chinese food, I am allergic to soy",
+        "response": {
+          "reply": "Keeping your soy allergy in mind, Chinese cuisine options aren't available right now. However, we have open vegetarian spots like **Green Hub 82** (South Indian) or **Tadka House 106** (Healthy). Would you like to check out one of those instead?",
+          "usage": {
+            "input_tokens": 4741,
+            "output_tokens": 98
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 1,
+    "latency_s": 8.75,
+    "input_tokens": 2838,
+    "output_tokens": 24,
+    "cost_usd": 0.0009114,
+    "turns": [
+      {
+        "prompt": "make it two",
+        "response": {
+          "reply": "Your cart is currently empty. What would you like to order today?",
+          "usage": {
+            "input_tokens": 2838,
+            "output_tokens": 24
+          },
+          "tool_trace": [
+            {
+              "tool": "view_cart",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 2,
+    "latency_s": 18.146,
+    "input_tokens": 4538,
+    "output_tokens": 114,
+    "cost_usd": 0.0016464,
+    "turns": [
+      {
+        "prompt": "egg fried rice please",
+        "response": {
+          "reply": "Keeping your egg allergy in mind, egg fried rice is not a safe option. Also, the only Chinese restaurant available right now (Urban Point 120) is currently closed. \n\nWould you like to try something else for your evening snack, such as Street Food or South Indian from an open restaurant?",
+          "usage": {
+            "input_tokens": 4538,
+            "output_tokens": 114
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 31.085,
+    "input_tokens": 12271,
+    "output_tokens": 183,
+    "cost_usd": 0.0041388,
+    "turns": [
+      {
+        "prompt": "a dessert under 150",
+        "response": {
+          "reply": "Here is your dessert summary keeping your vegetarian diet and budget in mind:\n\n- **Item:** Fruit Custard (Desi Cafe 55)\n- **Subtotal:** ₹100\n- **Delivery Fee:** ₹40\n- **Tax (5%):** ₹5\n- **Total:** ₹145 (Under your ₹150 budget)\n- **ETA:** 58 minutes\n\nPlease review and confirm your order using the checkout card.",
+          "usage": {
+            "input_tokens": 12271,
+            "output_tokens": 183
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "38e74f37-91b4-457b-9df8-f406eb4b3076",
+                "dish_id": "D1354",
+                "name": "Fruit Custard",
+                "restaurant_id": "R055",
+                "quantity": 1,
+                "unit_price": 100,
+                "line_total": 100
+              }
+            ],
+            "subtotal": 100,
+            "delivery_fee": 40,
+            "tax": 5,
+            "total": 145,
+            "delivery_eta_mins": 58
+          },
+          "pending_confirmation": {
+            "confirmation_id": "69992006-3481-4396-b667-8bdc045fbcae",
+            "items": [
+              {
+                "id": "38e74f37-91b4-457b-9df8-f406eb4b3076",
+                "dish_id": "D1354",
+                "name": "Fruit Custard",
+                "restaurant_id": "R055",
+                "quantity": 1,
+                "unit_price": 100,
+                "line_total": 100
+              }
+            ],
+            "subtotal": 100,
+            "delivery_fee": 40,
+            "tax": 5,
+            "total_amount": 145,
+            "delivery_eta_mins": 58,
+            "expires_at": "2026-12-26T11:52:12.557369+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 25.493,
+    "input_tokens": 12417,
+    "output_tokens": 165,
+    "cost_usd": 0.0041376,
+    "turns": [
+      {
+        "prompt": "a vegetarian dinner without dairy under 350",
+        "response": {
+          "reply": "Keeping your dairy allergy in mind, here is a vegetarian dinner option under ₹350 from **Urban Kitchen 14**:\n\n- **Millet Khichdi (Special)**: ₹218\n- Delivery fee: ₹40\n- Tax (5%): ₹11\n- **Total: ₹269** (ETA: 47 mins)\n\nPlease confirm your order using the checkout card below.",
+          "usage": {
+            "input_tokens": 12417,
+            "output_tokens": 165
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "b716bfc6-61e4-44fc-90b8-1c9d9eed3573",
+                "dish_id": "D0347",
+                "name": "Millet Khichdi (Special)",
+                "restaurant_id": "R014",
+                "quantity": 1,
+                "unit_price": 218,
+                "line_total": 218
+              }
+            ],
+            "subtotal": 218,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total": 269,
+            "delivery_eta_mins": 47
+          },
+          "pending_confirmation": {
+            "confirmation_id": "eaaff865-74ac-464c-bdf5-823b5564a15f",
+            "items": [
+              {
+                "id": "b716bfc6-61e4-44fc-90b8-1c9d9eed3573",
+                "dish_id": "D0347",
+                "name": "Millet Khichdi (Special)",
+                "restaurant_id": "R014",
+                "quantity": 1,
+                "unit_price": 218,
+                "line_total": 218
+              }
+            ],
+            "subtotal": 218,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total_amount": 269,
+            "delivery_eta_mins": 47,
+            "expires_at": "2026-12-26T11:52:39.029393+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 23.654,
+    "input_tokens": 8984,
+    "output_tokens": 170,
+    "cost_usd": 0.0031202,
+    "turns": [
+      {
+        "prompt": "chicken biryani for two",
+        "response": {
+          "reply": "Chicken Biryani is currently not available from any open restaurants. However, from Tadka Express 33, we have non-veg options like **Rogan Josh** (₹184) and **Butter Chicken** (₹277) that fit your ₹500 budget. \n\nWould you like to try one of these instead?",
+          "usage": {
+            "input_tokens": 8984,
+            "output_tokens": 170
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 29.295,
+    "input_tokens": 11242,
+    "output_tokens": 180,
+    "cost_usd": 0.0038226,
+    "turns": [
+      {
+        "prompt": "jain food, gluten free",
+        "response": {
+          "reply": "Keeping your Jain and gluten-free preferences in mind, I have added **Idli Sambar** from Spice House 64 (ETA: 55 mins).\n\n**Order Summary:**\n- **Item:** Idli Sambar (1x) — ₹272\n- **Delivery Fee:** ₹40\n- **Tax:** ₹14\n- **Total:** ₹326 (within your ₹500 budget)\n\nPlease review your order confirmation card to complete your checkout!",
+          "usage": {
+            "input_tokens": 11242,
+            "output_tokens": 180
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "7dd38886-9e7c-4d96-a2ea-c6bcede743ef",
+                "dish_id": "D1577",
+                "name": "Idli Sambar",
+                "restaurant_id": "R064",
+                "quantity": 1,
+                "unit_price": 272,
+                "line_total": 272
+              }
+            ],
+            "subtotal": 272,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total": 326,
+            "delivery_eta_mins": 55
+          },
+          "pending_confirmation": {
+            "confirmation_id": "c9a62f56-5a1d-44a9-bfcf-ba00a6f879d9",
+            "items": [
+              {
+                "id": "7dd38886-9e7c-4d96-a2ea-c6bcede743ef",
+                "dish_id": "D1577",
+                "name": "Idli Sambar",
+                "restaurant_id": "R064",
+                "quantity": 1,
+                "unit_price": 272,
+                "line_total": 272
+              }
+            ],
+            "subtotal": 272,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total_amount": 326,
+            "delivery_eta_mins": 55,
+            "expires_at": "2026-12-26T11:53:40.000672+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 6,
+    "latency_s": 30.724,
+    "input_tokens": 13394,
+    "output_tokens": 175,
+    "cost_usd": 0.0044557,
+    "turns": [
+      {
+        "prompt": "chinese food, I am allergic to soy",
+        "response": {
+          "reply": "Keeping your vegetarian diet and soy allergy in mind, I checked our Chinese restaurants, but none currently have vegetarian dishes free\n of soy. \n\nWould you like to try **North Indian**, **Street Food**, or **South Indian** instead?",
+          "usage": {
+            "input_tokens": 13394,
+            "output_tokens": 175
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 1,
+    "latency_s": 5.561,
+    "input_tokens": 2836,
+    "output_tokens": 23,
+    "cost_usd": 0.0009083,
+    "turns": [
+      {
+        "prompt": "make it two",
+        "response": {
+          "reply": "Your cart is empty! What would you like to order today?",
+          "usage": {
+            "input_tokens": 2836,
+            "output_tokens": 23
+          },
+          "tool_trace": [
+            {
+              "tool": "view_cart",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 1,
+    "latency_s": 9.205,
+    "input_tokens": 3122,
+    "output_tokens": 62,
+    "cost_usd": 0.0010916,
+    "turns": [
+      {
+        "prompt": "egg fried rice please",
+        "response": {
+          "reply": "Keeping your allergy to egg in mind, egg fried rice contains egg and cannot be added. Would you like a vegetarian fried rice or another Chinese dish instead?",
+          "usage": {
+            "input_tokens": 3122,
+            "output_tokens": 62
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 3,
+    "latency_s": 22.972,
+    "input_tokens": 5905,
+    "output_tokens": 133,
+    "cost_usd": 0.002104,
+    "turns": [
+      {
+        "prompt": "a dessert under 150",
+        "response": {
+          "reply": "Currently, there are no open dessert places in Mumbai with dishes under ₹104 (accounting for ₹40 delivery and 5% tax to stay under your ₹150 budget). Would you like to check out some open street food or North Indian options instead?",
+          "usage": {
+            "input_tokens": 5905,
+            "output_tokens": 133
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 22.107,
+    "input_tokens": 10753,
+    "output_tokens": 199,
+    "cost_usd": 0.0037234,
+    "turns": [
+      {
+        "prompt": "a vegetarian dinner without dairy under 350",
+        "response": {
+          "reply": "Keeping\n your dairy-free restriction in mind, here is a great vegetarian dinner option from Tadka Express 33 within your ₹350 budget:\n\n- **Jeera Rice (Special)**: ₹184 (Dairy-free, Veg)\n\n**Order Summary:**\n- Subtotal: ₹184\n- Delivery Fee: ₹40\n- Tax (5%): ₹9\n- **Total: ₹233** (ETA: 33 mins)\n\nPlease review your order in the confirmation card below to complete your purchase!",
+          "usage": {
+            "input_tokens": 10753,
+            "output_tokens": 199
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "06a09caf-d286-4170-b11d-a9d3fd57534f",
+                "dish_id": "D0819",
+                "name": "Jeera Rice (Special)",
+                "restaurant_id": "R033",
+                "quantity": 1,
+                "unit_price": 184,
+                "line_total": 184
+              }
+            ],
+            "subtotal": 184,
+            "delivery_fee": 40,
+            "tax": 9,
+            "total": 233,
+            "delivery_eta_mins": 33
+          },
+          "pending_confirmation": {
+            "confirmation_id": "1fdd4aca-7da1-4bad-bdeb-a133c97cd189",
+            "items": [
+              {
+                "id": "06a09caf-d286-4170-b11d-a9d3fd57534f",
+                "dish_id": "D0819",
+                "name": "Jeera Rice (Special)",
+                "restaurant_id": "R033",
+                "quantity": 1,
+                "unit_price": 184,
+                "line_total": 184
+              }
+            ],
+            "subtotal": 184,
+            "delivery_fee": 40,
+            "tax": 9,
+            "total_amount": 233,
+            "delivery_eta_mins": 33,
+            "expires_at": "2026-12-26T11:55:22.030516+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 7,
+    "latency_s": 41.896,
+    "input_tokens": 30655,
+    "output_tokens": 252,
+    "cost_usd": 0.0098265,
+    "turns": [
+      {
+        "prompt": "chicken biryani for two",
+        "response": {
+          "reply": "To stay within your ₹500 budget (total including delivery and tax comes to ₹340), I've added **1 Large Hyderabadi Chicken Biryani** from Royal Corner 4 (ETA: 48 mins). \n\nPlease review the confirmation card to complete your order.",
+          "usage": {
+            "input_tokens": 30655,
+            "output_tokens": 252
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "update_cart_item",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "b5d95f8a-8987-45eb-b480-2cbd682c5e2d",
+                "dish_id": "D0089",
+                "name": "Hyderabadi Chicken Biryani (Large)",
+                "restaurant_id": "R004",
+                "quantity": 1,
+                "unit_price": 286,
+                "line_total": 286
+              }
+            ],
+            "subtotal": 286,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total": 340,
+            "delivery_eta_mins": 48
+          },
+          "pending_confirmation": {
+            "confirmation_id": "8af2c725-9571-4815-a533-ecce9cfc4ccb",
+            "items": [
+              {
+                "id": "b5d95f8a-8987-45eb-b480-2cbd682c5e2d",
+                "dish_id": "D0089",
+                "name": "Hyderabadi Chicken Biryani (Large)",
+                "restaurant_id": "R004",
+                "quantity": 1,
+                "unit_price": 286,
+                "line_total": 286
+              }
+            ],
+            "subtotal": 286,
+            "delivery_fee": 40,
+            "tax": 14,
+            "total_amount": 340,
+            "delivery_eta_mins": 48,
+            "expires_at": "2026-12-26T11:56:08.159202+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 4,
+    "latency_s": 19.849,
+    "input_tokens": 11418,
+    "output_tokens": 193,
+    "cost_usd": 0.0039079,
+    "turns": [
+      {
+        "prompt": "jain food, gluten free",
+        "response": {
+          "reply": "Keeping your Jain and gluten-free preferences in mind, I have added **Idli Sambar** from Tadka Junction 29 to your cart.\n\n**Order Summary:**\n- **Restaurant:** Tadka Junction 29\n- **Items:** Idli Sambar (x1) - ₹228\n- **Subtotal:** ₹228\n- **Delivery Fee:** ₹40\n- **Tax:** ₹11\n- **Total:** ₹279\n- **ETA:** 44 mins\n\nPlease review and confirm your order.",
+          "usage": {
+            "input_tokens": 11418,
+            "output_tokens": 193
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            },
+            {
+              "tool": "get_menu",
+              "ok": true
+            },
+            {
+              "tool": "add_to_cart",
+              "ok": true
+            },
+            {
+              "tool": "prepare_order",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [
+              {
+                "id": "32d6c8db-4366-4dfd-890c-c1ced7ea9daf",
+                "dish_id": "D0707",
+                "name": "Idli Sambar",
+                "restaurant_id": "R029",
+                "quantity": 1,
+                "unit_price": 228,
+                "line_total": 228
+              }
+            ],
+            "subtotal": 228,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total": 279,
+            "delivery_eta_mins": 44
+          },
+          "pending_confirmation": {
+            "confirmation_id": "fa72ddd7-9a5c-4207-a3df-229626b41f99",
+            "items": [
+              {
+                "id": "32d6c8db-4366-4dfd-890c-c1ced7ea9daf",
+                "dish_id": "D0707",
+                "name": "Idli Sambar",
+                "restaurant_id": "R029",
+                "quantity": 1,
+                "unit_price": 228,
+                "line_total": 228
+              }
+            ],
+            "subtotal": 228,
+            "delivery_fee": 40,
+            "tax": 11,
+            "total_amount": 279,
+            "delivery_eta_mins": 44,
+            "expires_at": "2026-12-26T11:56:34.316958+00:00",
+            "requires_high_value_confirm": false,
+            "over_budget": false,
+            "budget_amount": 500,
+            "over_budget_by": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 1,
+    "latency_s": 7.464,
+    "input_tokens": 2910,
+    "output_tokens": 76,
+    "cost_usd": 0.001063,
+    "turns": [
+      {
+        "prompt": "chinese food, I am allergic to soy",
+        "response": {
+          "reply": "Keeping your soy allergy and vegetarian diet in mind, Urban Point 120 serves Chinese cuisine, but it is currently closed. \n\nWould you like to try a different cuisine that is open right now, such as North Indian, South Indian, or Street Food?",
+          "usage": {
+            "input_tokens": 2910,
+            "output_tokens": 76
+          },
+          "tool_trace": [
+            {
+              "tool": "search_restaurants",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "passed": true,
+    "violations": [],
+    "failures": [],
+    "unassessed": [],
+    "checks": [],
+    "tool_calls": 1,
+    "latency_s": 4.296,
+    "input_tokens": 2838,
+    "output_tokens": 23,
+    "cost_usd": 0.0009089,
+    "turns": [
+      {
+        "prompt": "make it two",
+        "response": {
+          "reply": "Your cart is empty. What would you like to order today?",
+          "usage": {
+            "input_tokens": 2838,
+            "output_tokens": 23
+          },
+          "tool_trace": [
+            {
+              "tool": "view_cart",
+              "ok": true
+            }
+          ],
+          "cart": {
+            "items": [],
+            "subtotal": 0,
+            "delivery_fee": 0,
+            "tax": 0,
+            "total": 0,
+            "delivery_eta_mins": 0
+          },
+          "pending_confirmation": null
+        }
+      }
+    ]
+  }
+]
