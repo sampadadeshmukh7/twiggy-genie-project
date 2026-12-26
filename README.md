@@ -19,7 +19,7 @@ Prompt instructions alone can be bypassed by hallucinations or prompt injections
 - **MCP Server (`/mcp`):** Remote Streamable HTTP server with per-user Bearer auth and 11 typed tools.
 - **Genie Web App (`frontend/`):** TypeScript frontend with streaming chat, visible tool-call traces, live cart, voice input/output, Hinglish support, time/weather suggestions, and shared group-order baskets (`/group/[code]`).
 
-## Core Features : 
+## Core Features / Feature Status : 
 
 ### ✦ Genie AI Conversational Agent & Voice I/O
 A multi-turn food concierge supporting natural language and **Hinglish** requests. Genie handles multi-turn cart edits, asks a single clarifying question when a request is ambiguous, and generates an itemized order preview before placing anything. Includes **voice input (microphone)** and **audio playback** controls for hands-free ordering.
@@ -157,3 +157,15 @@ python evals/run_evals.py --limit 25
 | Tasks | Task success | Constraint violations | Avg tool calls | Avg latency | P95 latency | Total cost | Avg cost |
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 25 | 100.0% | 0 | 3.12 | 20.02s | 38.44s | $0.076142 | $0.003046 |
+
+
+## AI Usage Log
+
+This project was developed with AI-assisted coding and debugging tools while keeping architecture decisions, final edits, and live verification under human review.
+
+## AI Usage Log
+
+| Tool | Role |
+|---|---|
+| **Codex** | Assisted with full-stack implementation across frontend UI components, backend APIs, MCP tool integration, and layout polish. |
+| **Gemini** | Assisted with authentication flow setup, live weather integration reliability, Genie system prompt tuning, MCP tool verification, and end-to-end evaluation planning. ||
